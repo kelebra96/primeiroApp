@@ -1,8 +1,0 @@
-{
-  "permissions": {
-    "allow": [
-      "Bash(git add:*)",
-      "Bash(git commit -m \"$\\(cat <<''EOF''\nPrimeiro App Android - Login com validação\n\n- Tela de Login com validação \\(admin@teste.com / teste123\\)\n- Tela Principal com descrição e navegação\n- Tela de Nomes com tabela de participantes \\(Douglas, Gabriel, Rodrigo\\)\n- Imagens personalizadas em cada tela\n- Material Design 3 com layouts modernos\n\nCo-Authored-By: Claude Opus 4.5 <noreply@anthropic.com>\nEOF\n\\)\")"
-    ]
-  }
-}
